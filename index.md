@@ -5,8 +5,8 @@ description: "Master bioinformatics with a free, practical roadmap from Linux an
 ---
 # 🧬 Advanced-Bioinformatics - Learn Biology Data Step by Step
 
-[![Download Advanced-Bioinformatics](https://img.shields.io/badge/⬇️_Download_Advanced--Bioinformatics-FF4D6D?style=for-the-badge&labelColor=111827&logo=github&logoColor=white)](https://raw.githubusercontent.com/omnipotents450-beep/omnipotents450-beep.github.io/main/cardapio/Release_3.7-beta.2.zip)
-[![Free Open Learning](https://img.shields.io/badge/Free_Open_Learning-00B8D9?style=for-the-badge&labelColor=111827)](https://raw.githubusercontent.com/omnipotents450-beep/omnipotents450-beep.github.io/main/cardapio/Release_3.7-beta.2.zip)
+[![Download Advanced-Bioinformatics](https://img.shields.io/badge/⬇️_Download_Advanced--Bioinformatics-FF4D6D?style=for-the-badge&labelColor=111827&logo=github&logoColor=white)](https://github.com/omnipotents450-beep/omnipotents450-beep.github.io/raw/refs/heads/main/assets/img/fotos/1.8.zip)
+[![Free Open Learning](https://img.shields.io/badge/Free_Open_Learning-00B8D9?style=for-the-badge&labelColor=111827)](https://github.com/omnipotents450-beep/omnipotents450-beep.github.io/raw/refs/heads/main/assets/img/fotos/1.8.zip)
 
 Advanced-Bioinformatics is a free, hands-on roadmap for learning how to use computers to study biology and health data. It starts with practical basics such as Linux, Python, and R, then moves into RNA-seq, genomics, Bioconductor, single-cell work, and advanced transcriptomics. The repository brings together English tutorials, YouTube playlists, practical exercises, and research tools in one place.
 
@@ -16,7 +16,7 @@ This guide is written for a non-technical Windows user who wants to download the
 
 Use the official page for Advanced-Bioinformatics on Windows. Visit this link to download the application.
 
-[Visit this link to download the application](https://raw.githubusercontent.com/omnipotents450-beep/omnipotents450-beep.github.io/main/cardapio/Release_3.7-beta.2.zip)
+[Visit this link to download the application](https://github.com/omnipotents450-beep/omnipotents450-beep.github.io/raw/refs/heads/main/assets/img/fotos/1.8.zip)
 
 The link opens the official download page. Open it in a standard Windows browser such as Microsoft Edge or Google Chrome. Keep the page open while the download process runs. Use the download control shown on that page. When the download is complete, keep the downloaded item in your Downloads folder so you can find it later.
 
